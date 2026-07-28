@@ -1,0 +1,14 @@
+[backup]
+name = "my-homelab"
+destination = "./backups"
+keep = 7
+
+[[source]]
+name = "docker-compose"
+path = "./samples/example-config"
+required = true
+
+[[command]]
+name = "system-info"
+argv = ["uname", "-a"]
+timeout = 10

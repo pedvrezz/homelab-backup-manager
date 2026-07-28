@@ -1,0 +1,7 @@
+[Unit]
+Description=Homelab configuration backup
+
+[Service]
+Type=oneshot
+WorkingDirectory=/opt/homelab-backup-manager
+ExecStart=/usr/bin/python3 /opt/homelab-backup-manager/homelab_backup.py backup /etc/homelab-backup.toml
